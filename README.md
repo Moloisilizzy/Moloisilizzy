@@ -1,4 +1,5 @@
-![Moloisi Lizzy Masoga](WhatsApp Image 2026-11-28 at 17.39.55.jpeg)
+![Moloisi Lizzy Masoga](WhatsApp%20Image%202026-11-28%20at%2017.39.55.jpeg)
+
 Hi, I'm Moloisi Lizzy Masoga 
 
 BSc in Computing | Cybersecurity & Cloud Enthusiast
