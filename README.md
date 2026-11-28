@@ -1,4 +1,4 @@
-
+![Moloisi Lizzy Masoga](WhatsApp Image 2026-11-28 at 17.39.55.jpeg)
 Hi, I'm Moloisi Lizzy Masoga 
 
 BSc in Computing | Cybersecurity & Cloud Enthusiast
