@@ -1,49 +1,34 @@
-Hi, I'm Moloisi Lizzy Masoga 👋
+
+Hi, I'm Moloisi Lizzy Masoga 
 
 BSc in Computing | Cybersecurity & Cloud Enthusiast
 
-I am a Computing student passionate about cybersecurity, cloud technologies and protecting digital environments.
+I am a Computing student passionate about cybersecurity, cloud technologies and protecting digital environments. I enjoy building practical skills through hands-on labs, exploring Microsoft security technologies and documenting my technical learning journey.
 
-I enjoy building practical skills through hands-on labs, exploring Microsoft security technologies and documenting my technical learning journey.
+ Areas of Interest
 
-🔐 Areas of Interest
+My areas of interest include Cybersecurity, Security Operations (SOC), Microsoft Azure, Cloud Security, Identity and Access Management, and Security Monitoring and Automation.
 
-- Cybersecurity
-- Security Operations (SOC)
-- Microsoft Azure
-- Cloud Security
-- Identity and Access Management
-- Security Monitoring and Automation
+Technologies & Tools
 
-🛠️ Technologies & Tools
+I work with Microsoft Azure, Microsoft Sentinel, Microsoft Defender, Azure Monitor, Log Analytics and KQL.
 
-- Microsoft Azure
-- Microsoft Sentinel
-- Microsoft Defender
-- Azure Monitor
-- Log Analytics
-- KQL
+Certifications
 
-📜 Certifications
+I hold three Microsoft certifications: Microsoft Azure Fundamentals (AZ-900), Microsoft Azure Security Technologies (AZ-500), and Microsoft Security Operations Analyst (SC-200).
 
-- Microsoft Azure Fundamentals (AZ-900)
-- Microsoft Azure Security Technologies (AZ-500)
-- Microsoft Security Operations Analyst (SC-200)
+Featured Projects
 
-💻 Featured Projects
+My projects include Azure Security Technologies Labs, focusing on hands-on Azure firewall deployment, configuration and security testing, and Azure Security Monitoring, exploring Azure Monitor, Log Analytics, Data Collection Rules and Microsoft Defender for Cloud.
 
-- Azure Security Technologies Labs – Hands-on Azure firewall deployment, configuration and security testing.
-- Azure Security Monitoring – Exploring Azure Monitor, Log Analytics, Data Collection Rules and Microsoft Defender for Cloud.
+Current Focus
 
-🎯 Current Focus
+I am currently strengthening my cybersecurity and cloud security skills, building practical security projects, expanding my GitHub portfolio and preparing for opportunities in cybersecurity.
 
-- Strengthening my cybersecurity and cloud security skills.
-- Building practical security projects.
-- Expanding my GitHub portfolio.
-- Preparing for opportunities in cybersecurity.
+Connect With Me
 
-📫 Connect With Me
+GitHub: "@Moloisilizzy" (https://github.com/Moloisilizzy)
 
-- GitHub: "@Moloisilizzy" (https://github.com/Moloisilizzy)
+---
 
 Learning, building and growing in cybersecurity, one project at a time.
