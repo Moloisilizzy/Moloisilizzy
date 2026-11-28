@@ -9,7 +9,7 @@ I am a Computing student passionate about cybersecurity, cloud technologies and 
 My areas of interest include Cybersecurity, Security Operations (SOC), Microsoft Azure, Cloud Security, Identity and Access Management, and Security Monitoring and Automation. I work with Microsoft Azure, Microsoft Sentinel, Microsoft Defender, Azure Monitor, Log Analytics and KQL.
 
 
-I hold three Microsoft certifications: Microsoft Azure Fundamentals (AZ-900), Microsoft Azure Security Technologies (AZ-500), and Microsoft Security Operations Analyst (SC-200). My projects include Azure Security Technologies Labs, focusing on hands-on Azure firewall deployment, configuration and security testing, and Azure Security Monitoring, exploring Azure Monitor, Log Analytics, Data Collection Rules and Microsoft Defender for Cloud. I am currently strengthening my cybersecurity and cloud security skills, building practical security projects, expanding my GitHub portfolio and preparing for opportunities in cybersecurity.
+I hold three Microsoft certifications: Microsoft Azure Fundamentals (AZ-900), Microsoft Azure Security Technologies (AZ-500), and Microsoft Security Operations Analyst (SC-200). My hands-on labs include Azure Security Technologies Labs, focusing on hands-on Azure firewall deployment, configuration and security testing, and Azure Security Monitoring, exploring Azure Monitor, Log Analytics, Data Collection Rules and Microsoft Defender for Cloud. I am currently strengthening my cybersecurity and cloud security skills, building practical security projects, expanding my GitHub portfolio and preparing for opportunities in cybersecurity.
 
 Connect With Me
 
